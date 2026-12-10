@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-083825-7026-HivertScottOkadaRegularTraceDiscriminant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $L_a$ denote left multiplication by $a$ on the Okada algebra $O_N(X,Y)$. In the permutation-word basis $(E_\\sigma)_{\\sigma\\in\\mathfrak{S}_N}$ define the regular-trace Gram matrix by\n$$G_N(\\sigma,\\tau)=\\operatorname{tr}(L_{E_\\sigma}L_{E_\\tau}).$$\nFor a rank-$N$ Fibonacci set $S$, let $M(S)$ be the set of Okada half arc-diagrams whose propagating label set is $S$. Write $V^S$ for the cell module with basis $M(S)$, and let $G_N^S=(\\varphi^S(H,K))_{H,K\\in M(S)}$ be the Gram matrix of its cellular bilinear form. The form is specified by\n$$E_{H\\bowtie H}\\cdot K=\\varphi^S(H,K)H,$$\nwhere $\\bowtie$ glues two halves along equal propagating labels and $\\cdot$ denotes the cell module action.\n\nDetermine whether the following exact identity holds for every choice of rank, field and parameters:\n$$\\det G_N=\\prod_{S\\in\\mathcal F_N}(\\det G_N^S)^{2|M(S)|}.$$\nHere $\\mathcal F_N$ comprises all rank-$N$ Fibonacci sets, and $|M(S)|=\\dim V^S$ is the number of saturated chains ending at the Fibonacci word $\\operatorname{Fib}(S)$.",
+          "title": "Hivert–Scott Conjecture 7.9 on the Okada regular-trace discriminant",
+          "value": "The conjecture asks for an exact expression of the regular-trace discriminant in terms of determinants of the cellular bilinear forms, linking the permutation-word basis to the cellular structure of the Okada algebra."
+        },
+        "zh": {
+          "statement": "记 $L_a$ 为 Okada 代数 $O_N(X,Y)$ 上由 $a$ 给出的左乘算子。在排列词基 $(E_\\sigma)_{\\sigma\\in\\mathfrak{S}_N}$ 中定义正则迹的 Gram 矩阵\n$$G_N(\\sigma,\\tau)=\\operatorname{tr}(L_{E_\\sigma}L_{E_\\tau}).$$\n对于秩为 $N$ 的 Fibonacci 集 $S$，令 $M(S)$ 为传播弧标签集恰为 $S$ 的 Okada 半弧图组成的集合。记 $V^S$ 为以 $M(S)$ 为基的胞腔模，$G_N^S=(\\varphi^S(H,K))_{H,K\\in M(S)}$ 为其胞腔双线性型的 Gram 矩阵。该双线性型由下式确定\n$$E_{H\\bowtie H}\\cdot K=\\varphi^S(H,K)H.$$\n其中 $\\bowtie$ 表示沿相同的传播弧标签粘合两个半弧图，$\\cdot$ 表示胞腔模作用。\n\n判断以下精确等式是否对所有上述秩、域和参数成立\n$$\\det G_N=\\prod_{S\\in\\mathcal F_N}(\\det G_N^S)^{2|M(S)|}.$$\n这里 $\\mathcal F_N$ 是所有秩为 $N$ 的 Fibonacci 集组成的集合，$|M(S)|=\\dim V^S$ 等于终止于 Fibonacci 词 $\\operatorname{Fib}(S)$ 的饱和链数。",
+          "title": "Hivert–Scott 猜想 7.9：Okada 代数的正则迹判别式",
+          "value": "该猜想试图利用各胞腔模双线性型的 Gram 行列式精确表示正则迹判别式，从而联系 Okada 代数的排列词基与胞腔结构。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Florent Hivert",
+          "Jeanne Scott"
+        ],
+        "locator": "arXiv:2609.01440v1, §7.2, Conjecture 7.9, p. 60.",
+        "path": "README.md",
+        "prior_credit": "Hivert and Scott posed the exact identity in Conjecture 7.9. The fixed TrureTuring declaration D5.S0.Certificates.Combinatorics.OkadaDiscriminantRefutation.result refutes this identity at rank three over the rationals, where the regular-trace determinant is −16 and the product of cell Gram determinants is 1.",
+        "revision": "2d2a0d41ede346e16d0534fb363996ca85d52ccb",
+        "sha256": "ff7250453580e5e82e509b344a30b65058ed07670b027cf12c5828e449925f6d"
+      },
+      "state": "preparing",
+      "target_digest": "1d11734c8618c695869558bc1b27fb58ad920e5b2ce23f7ab0f8583d7cb34515"
+    }
+  }
 }
