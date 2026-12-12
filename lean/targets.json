@@ -32,11 +32,11 @@
         "locator": "arXiv:2609.01440v1, §7.2, Conjecture 7.9, p. 60.",
         "path": "README.md",
         "prior_credit": "Hivert and Scott posed the exact identity in Conjecture 7.9. The fixed TrureTuring declaration D5.S0.Certificates.Combinatorics.OkadaDiscriminantRefutation.result refutes this identity at rank three over the rationals, where the regular-trace determinant is −16 and the product of cell Gram determinants is 1.",
-        "revision": "a9394e543a9b14f2be8e4dd396ca88f7fc3ee1ef",
-        "sha256": "708ebbd503508d15f131d8e31c9fcdfef13a9970c79a2529958aeb7d00e6f5e2"
+        "revision": "68e749968f202886f0d0cefe8bbeaa52fe869cef",
+        "sha256": "67d6b8fa35ec5dab92b7d62c54d83df151d7c92db7a83efcc0425ebf27f4b448"
       },
       "state": "preparing",
-      "target_digest": "192354efd22c831024e3c9a8a9facae9ba9379cfc6d2b604f5f3d1c0ac1c741d"
+      "target_digest": "2ab18842389167e60729cea38afeaba3c936ceb4ad67263f09fbbd12f1dc400d"
     }
   }
 }
