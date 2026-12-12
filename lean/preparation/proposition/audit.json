@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Rank one has two empty families and rank two has an empty sandwich family. Rank zero of the source is the field with unit in each Gram entry.",
+      "clause": "rank-field-and-parameters",
+      "conclusion": "Every choice enters the determinant equality for the quotient presented with its own two parameter families.",
+      "definitions": "The two finite domains correspond to the generator indices and the lower indices of neighboring generators in the sandwich relation.",
+      "dependencies": "Definition 1.2 identifies the relevant parameter indices, and Section 6.1 describes their finite truncation at each rank.",
+      "hypotheses": "The positivity premise is the only bound on rank. The field and function binders allow arbitrary characteristic and all scalar values.",
+      "nonvacuity": "The allowed choices include rank three over the rationals, where two square parameters and one sandwich parameter specify the fixed witness.",
+      "quantifiers": "The binders quantify over every positive natural rank, every field in the declared Lean universe and every pair of field valued parameter families.",
+      "scope_and_credit": "Positive ranks cover the substantive cases of Hivert and Scott’s conjecture because the source rank zero identity holds in the unit algebra.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The square family starts at rank two, the sandwiches start at rank three and distant commutation first appears at rank four.",
+      "clause": "okada-algebra-presentation",
+      "conclusion": "The quotient imposes the specified scalar multiple for squares and sandwiches and swaps the generators in distant products.",
+      "definitions": "The algebra is the quotient of the unital free algebra by the pairs that impose the three relations in Definition 1.2.",
+      "dependencies": "The presentation and index bounds come from Definition 1.2. Theorem 3.20 gives dimension and a basis for this particular quotient.",
+      "hypotheses": "The square uses the parameter at its own index. The distant pair uses absolute separation at least two. The larger index appears twice in a sandwich.",
+      "nonvacuity": "Zero parameters are permitted and the permutation words form a basis in every specialization by the source basis theorem.",
+      "quantifiers": "The relation lists every generator square, every pair separated by at least two and every adjacent pair indexed by its smaller generator.",
+      "scope_and_credit": "Okada introduced the algebra that Hivert and Scott use for the exact regular trace determinant identity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A code entry of zero contributes an empty generator block, so the identity permutation gives the unit at every rank.",
+      "clause": "permutation-word-basis",
+      "conclusion": "Multiplying the selected quotient generators in their list order gives the element of the regular basis specified by the source.",
+      "definitions": "Inverse positions count smaller values occurring later. The list descends within each generator block and concatenates the blocks by increasing value.",
+      "dependencies": "Definitions 3.3 and 3.4 give the inverse position count and ordered product. Theorem 3.20 establishes the basis.",
+      "hypotheses": "Shifting both values and generator indices from one based to zero based preserves the order and the endpoints of every block.",
+      "nonvacuity": "Every finite symmetric group includes the identity and all its basis words retain their independence for arbitrary parameters by the source theorem.",
+      "quantifiers": "The code is computed at every value of every permutation, and the associated words index both axes of the regular trace matrix.",
+      "scope_and_credit": "The source credits Okada’s basis construction and uses these words in the regular trace preamble immediately preceding Conjecture 7.9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank one the only basis word is the unit and its left multiplication on the one dimensional algebra has trace one.",
+      "clause": "regular-trace-gram",
+      "conclusion": "Taking the determinant of that permutation indexed matrix gives the left hand side of Conjecture 7.9.",
+      "definitions": "The regular entry is the ordinary trace on the presented algebra of the composition of left multiplication by the two quotient basis words.",
+      "dependencies": "The paragraph immediately before Conjecture 7.9 specifies left regular trace and Theorem 3.20 identifies the underlying permutation basis.",
+      "hypotheses": "Theorem 3.20 gives finite dimension for all specializations, so the ordinary trace is taken on the full finite dimensional quotient.",
+      "nonvacuity": "The fixed rank three certificate constructs a basis of the actual quotient and obtains a six by six regular trace matrix.",
+      "quantifiers": "The row and column permutations range independently over the symmetric group on the rank sized set.",
+      "scope_and_credit": "Hivert and Scott state the exact determinant equality. Their preamble credits Stanley with asking to compute the discriminant.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The full set is always Fibonacci and the empty set is Fibonacci in even rank. The singleton identity diagram gives the initial positive rank case.",
+      "clause": "fibonacci-sets-and-diagram-basis",
+      "conclusion": "Gluing recovers the full diagram. Removing its top identity arc or flattening the largest right descent yields the source generator word by recursion.",
+      "definitions": "An involution gives paired and propagating vertices. Its label map records the endpoint bound, parity and strict nesting order in the source diagram.",
+      "dependencies": "Definitions 3.39, 4.3 and 4.5 fix the label rules. Definition 3.55 and Propositions 3.56 and 3.57 give the recursion. Corollary 3.61 and Definition 3.63 identify its permutation.",
+      "hypotheses": "The subset size has the parity of the rank and each sorted label has the parity of its position. Propagating labels are strictly ordered in both halves.",
+      "nonvacuity": "The chain correspondence supplies the cell index sets, and the fixed rank three certificate enumerates all the full diagrams used at the witness.",
+      "quantifiers": "The indexing covers every rank specific Fibonacci subset and every admissible half diagram at that rank. A full diagram is a pair of halves with equal propagating labels.",
+      "scope_and_credit": "Hivert and Scott supply the diagram realization. The fixed certificate implements its right factorization for the basis coordinates at the rational witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the product changes labels or its scalar vanishes its retained coefficient is zero. If basis coordinates are unavailable the Lean definition is totalized by zero.",
+      "clause": "cell-module-action",
+      "conclusion": "The finite sum forms the linear extension of the specified multiplication coefficients and returns the coordinates of the resulting left half action.",
+      "definitions": "For an input basis half, use a full diagram with that half on both sides and extract the output coefficients with its right half retained.",
+      "dependencies": "Proposition 6.2, Theorem 6.3, Equation 35 and Remark 6.4 identify the multiplication scalar, the same cell action and its representative independence.",
+      "hypotheses": "The source product carries its specialized scalar. Products that leave the cell contribute zero, and the source action is independent of the chosen representative right half.",
+      "nonvacuity": "The fixed rank three certificate establishes diagram basis bijectivity and checks representative right half independence at the witness.",
+      "quantifiers": "For each Fibonacci set, the two indices range over the half diagrams with precisely that propagating label set, for every input vector and left multiplier.",
+      "scope_and_credit": "The English hypotheses invoke the source action equation for its coefficient. The Chinese hypotheses explicitly retain the coefficient together with the half diagram.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A scalar equal to zero satisfies the equation when the left side vanishes. The Lean definition also returns zero if the equation has no solution.",
+      "clause": "cellular-form-and-gram",
+      "conclusion": "The scalar specified by that action equation is the Gram entry with the first half as row index and the second half as column index.",
+      "definitions": "The left action of the full diagram made from two copies of the first half on the second half determines the multiple of the first basis vector.",
+      "dependencies": "Definition 7.7 specifies the action equation and matrix entries. The action is the half diagram module operation of Equation 35.",
+      "hypotheses": "The gluing is defined by common propagating labels. The scalar equation has at most one solution because the first basis vector has unit coordinate at its own index.",
+      "nonvacuity": "The fixed rational witness verifies all these equations and identifies each scalar using the unit coordinate at the first half.",
+      "quantifiers": "Both arguments of each form entry range over the same finite cell basis of half diagrams with the specified propagating labels.",
+      "scope_and_credit": "The source attributes the cellular form to Graham and Lehrer. The frozen statement uses Hivert and Scott’s specialization to the Okada diagram cells.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank zero the source has one empty word and one empty diagram in the sole cell. Both sides equal one. Positive rank begins with the unit case at rank one.",
+      "clause": "determinant-identity-and-exponents",
+      "conclusion": "The regular trace determinant equals the product of the powered cellular determinants with the stated coefficient of one.",
+      "definitions": "The exponent is twice the number of halves in the cell basis. The chain bijection gives the same dimension for the corresponding Fibonacci word.",
+      "dependencies": "Propositions 4.8 and 4.13 connect the index set with Fibonacci words and saturated chains. The exact equality appears in Conjecture 7.9.",
+      "hypotheses": "Both determinants and the product are in the chosen field. The exponents are natural numbers and the formulation includes singular Gram matrices.",
+      "nonvacuity": "The fixed rank three witness has cell dimensions one, one and two. Its regular trace determinant is negative sixteen and its cell product is one.",
+      "quantifiers": "The target places the exact equality under all the outer binders and takes a product over every Fibonacci set of the specified rank.",
+      "scope_and_credit": "Florent Hivert and Jeanne Scott posed the precise equality. The fixed Trureturing theorem supplies a prior refutation of that equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "68391f881f8870dea6c96ba536579b6a75c307c70b9bec999226711aa5401c8e",
+  "repository": "lean4human/L4H-20261210-083825-7026-HivertScottOkadaRegularTraceDiscriminant",
+  "reviewer_operation": "site-review-16K4Nvn_u4HI2IjKNKuyCbU95u4HhXZGuCyvg1l-JkY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete exact identity at page sixty has been checked against its preamble and the frozen source. The audited clauses cover rank, field and both parameter families, the three quotient relations, the permutation basis, the left regular trace, the diagram basis and Fibonacci indexing, the cell action, the form equation and the determinant product with the correct exponent. The omitted rank zero source case consists of one empty diagram and the unit algebra, giving one on both sides. Hivert and Scott state the equality as Conjecture 7.9.",
+  "source_digest": "67d6b8fa35ec5dab92b7d62c54d83df151d7c92db7a83efcc0425ebf27f4b448",
+  "target_id": "proposition"
+}
