@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At rank one both parameter tuples are empty. At rank two the first has one entry and the second is empty. The paper also defines rank zero, where the only basis word and diagram are empty products and both determinants are one.",
+      "clause": "rank-field-and-parameters",
+      "conclusion": "Each allowed choice is passed to the same determinant identity for the algebra with the chosen defining pairs.",
+      "definitions": "The field-valued families have index sets of sizes the rank minus one and the rank minus two, with natural subtraction at small ranks.",
+      "dependencies": "Definition 1.2 supplies the presentation and the start of Section 7.1 specifies the finite truncations of the parameter sequences.",
+      "hypotheses": "Positivity is the sole rank premise. The field class and the parameter domains permit every characteristic and specialization.",
+      "nonvacuity": "Rank three over the rationals admits the parameter choices used in the fixed refutation, so the universal binder has actual instances.",
+      "quantifiers": "The Lean binders quantify over every positive natural rank, every field in the declared universe and every pair of parameter families.",
+      "scope_and_credit": "The positive-rank formulation retains the full substantive equality posed by Hivert and Scott in Conjecture 7.9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There is no square relation at rank one. The sandwich first occurs at rank three, and distant commutation first occurs at rank four.",
+      "clause": "okada-algebra-presentation",
+      "conclusion": "The quotient identifies the stated words with the corresponding field scalar times the specified generator or the reversed distant product.",
+      "definitions": "The algebra is the ring quotient of the unital free algebra. Its defining pairs impose the square, distant commutation and oriented sandwich relations.",
+      "dependencies": "Definition 1.2 identifies the relations and their index bounds. Theorem 3.20 supplies the dimension and basis of the resulting algebra.",
+      "hypotheses": "The index separation is at least two in either direction. The sandwich places the larger adjacent generator at both ends and uses the lower parameter index.",
+      "nonvacuity": "Zero parameter entries are admitted by the quotient, and the paper supplies a permutation basis for all specializations.",
+      "quantifiers": "The three existential cases identify precisely the pairs of expressions for each permitted generator index or pair of distant indices.",
+      "scope_and_credit": "The presentation is Okada’s and is recalled by Hivert and Scott as the algebra of their conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When a code entry is zero the corresponding filtered list is empty. The identity permutation therefore gives the unit.",
+      "clause": "permutation-word-basis",
+      "conclusion": "The resulting ordered quotient product is the element indexed by the permutation in the source basis.",
+      "definitions": "Inverse permutation positions count the smaller values after the current value. The list concatenates the descending generator blocks in increasing value order.",
+      "dependencies": "Definitions 3.3 and 3.4 provide the code and order of multiplication. Theorem 3.20 proves the basis assertion.",
+      "hypotheses": "Translating one-based indices to Fin preserves the strict order and the lower endpoint of each block. The blocks use the quotient generators.",
+      "nonvacuity": "The permutation indexing is inhabited and the source theorem identifies these words as a basis even for degenerate specializations.",
+      "quantifiers": "Every permutation is used and its code is computed at every value in the rank-sized index set.",
+      "scope_and_credit": "This is the basis in the preamble to Conjecture 7.9, with Okada’s original basis construction credited in Section 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single permutation at rank one indexes the unit, whose left multiplication is the identity on the field.",
+      "clause": "regular-trace-gram",
+      "conclusion": "The determinant of this matrix is the discriminant on the left side of the conjecture.",
+      "definitions": "The matrix entries take the ordinary linear trace of the composition of two left multiplication operators on the presented quotient.",
+      "dependencies": "Theorem 3.20 supplies finite dimension. The paragraph preceding Conjecture 7.9 specifies the left regular representation and the ordering convention for the entries.",
+      "hypotheses": "The paper proves that the quotient is finite dimensional for every specialization. This supplies the space on which the regular trace is taken.",
+      "nonvacuity": "At the rational witness the quotient basis in the fixed declaration realizes the ordinary trace and supplies the six-by-six Gram matrix.",
+      "quantifiers": "Rows and columns range independently over all permutations of the rank-sized finite set.",
+      "scope_and_credit": "Hivert and Scott formulate this exact equality. Their preamble credits Stanley with the general discriminant question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The full set always satisfies the Fibonacci parity conditions. The empty set satisfies them in even rank and indexes diagrams with no propagating ends.",
+      "clause": "fibonacci-sets-and-diagram-basis",
+      "conclusion": "The glued diagram is assigned the product given by its recursive right factorization, giving the basis element indexed by the inverse monoid correspondence.",
+      "definitions": "A half diagram uses an involution with fixed points for propagating ends. Constant labels on pairs, endpoint bounds, parity, noncrossing and nesting order encode the source diagrams.",
+      "dependencies": "Definitions 3.39, 4.3 and 4.5 give the diagram and parity rules. Propositions 3.56 and 3.57 give the recursion. Corollary 3.61 and Definition 3.63 identify the inverse permutation. Proposition 6.2 gives the diagram basis.",
+      "hypotheses": "The subset size agrees with the rank in parity. Each sorted label agrees with its one-based position in parity, and the gluing matches strictly ordered propagating labels.",
+      "nonvacuity": "The paper identifies the half sets with saturated chains. The fixed proof enumerates all three cells and all six full diagrams at the witness.",
+      "quantifiers": "Every rank-specific subset and every permitted half diagram is considered. Gluing pairs two halves with the same propagating label set.",
+      "scope_and_credit": "The diagram basis and the recursion are source constructions of Hivert and Scott. The archived proof verifies the needed diagram coordinates at rank three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero multiplication coefficient or a change of cell gives zero in the retained coordinates. Coordinate extraction is totalized by zero outside diagram bijectivity, which the source basis proposition supplies for the intended presentation.",
+      "clause": "cell-module-action",
+      "conclusion": "The selected coefficients give the linear action of Equation (35), with its product scalar, and add the outputs weighted by the input coordinates.",
+      "definitions": "On a basis half the source action retains the resulting left half with the multiplication coefficient. Lean extracts the coordinate with the input half as its representative right half. The local finite instance filters exactly the halves with the prescribed label set.",
+      "dependencies": "Proposition 6.2 supplies the diagram basis and product coefficients. Theorem 6.3, Equation 35 and Remark 6.4 give the cellular action and the independence of the representative right half.",
+      "hypotheses": "The retained diagram is in the same cell and carries the prescribed right half. Products with different propagating labels have zero coefficient in these coordinates.",
+      "nonvacuity": "At the witness the fixed proof establishes bijectivity and proves that coefficient extraction gives the same result for every representative right half.",
+      "quantifiers": "The action is defined for each rank-specific Fibonacci set, for every algebra element and every input vector in its half-diagram coordinates.",
+      "scope_and_credit": "The English assumptions invoke Equation 35 for the scalar rule and the Chinese assumptions explicitly retain the coefficient. The archived proof verifies the active coordinate branch and representative independence at the witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition selects the unique scalar when the equation holds, including when that scalar is zero. Its fallback is zero when there is no scalar. Definition 7.7 supplies existence for the source objects and the fixed proof checks that branch at the witness.",
+      "clause": "cellular-form-and-gram",
+      "conclusion": "The selected scalar is the corresponding entry of the cellular Gram matrix.",
+      "definitions": "Applying the glued diagonal basis element for the first half to the second half gives the scalar multiple of the first basis vector in Definition 7.7.",
+      "dependencies": "Definition 7.7 defines the form and its Gram entries from the action in Equation (35). The fixed proof checks the form equation for all cells at the witness.",
+      "hypotheses": "Both halves are in the same cell. The scalar is unique whenever the equation holds because the coordinate of the first basis vector at itself is one.",
+      "nonvacuity": "At the rational witness all form equations have scalar solutions. Checking the first basis coordinate identifies each chosen scalar.",
+      "quantifiers": "For every cell the two Gram indices range over all halves with its given propagating label set.",
+      "scope_and_credit": "The form is the source cellular form of Hivert and Scott, invoking the general cellular form of Graham and Lehrer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank zero the paper’s empty diagram gives a one-dimensional cell and both determinants are one. The rank-one unit cell is also included in the positive-rank target.",
+      "clause": "determinant-identity-and-exponents",
+      "conclusion": "The frozen proposition asserts exact equality of the regular-trace determinant and the product of the powered cellular determinants.",
+      "definitions": "The exponent doubles the cardinality of the half diagram subtype. The added finite instance enumerates each of its elements once. The cardinality is the cell dimension and the number of saturated chains ending at its Fibonacci word.",
+      "dependencies": "Proposition 4.8 and Proposition 4.13 connect Fibonacci words to the half-diagram basis and its chains. Conjecture 7.9 gives the exact equality.",
+      "hypotheses": "The equality is in the given field. It uses each ordinary determinant and the stated integer exponent, allowing singular Gram matrices.",
+      "nonvacuity": "The fixed rank-three instance has cell dimensions one, one and two, a regular determinant of negative sixteen, and a cell determinant product of one.",
+      "quantifiers": "The conjecture ranges over the parameter choices in the outer binders, with a product over every rank-specific Fibonacci set.",
+      "scope_and_credit": "Hivert and Scott proposed the equality. The fixed Trureturing declaration supplies a refutation of that equality as its prior solution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "72410aa624a856751b9003fbdf22a26e87abbd7a1fc6a6a3a2e81d35ab124c34",
+  "repository": "lean4human/L4H-20261210-083825-7026-HivertScottOkadaRegularTraceDiscriminant",
+  "reviewer_operation": "site-review-iLKzAiqU0iRf-U4iwTJe3XvIIwQEzXYMzmmEk48pTd4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean target account for the rank, field and parameter binders, the oriented quotient relations, the permutation code and ordinary trace, the Fibonacci sets, arc diagrams and gluing, the multiplication coefficient in the cell action, the defining scalar equation for the cellular form, and the exact determinant product with doubled cell dimensions. The revised target enumerates the same half diagram subtype by filtering on the same propagating labels. That enumeration serves the action sum, the cellular determinant and the cardinality in its exponent. The source also admits rank zero, where the single empty word and diagram give unit Gram entries and both determinants are one. The paper supplies the general diagram basis and cellular action, and the fixed refutation explicitly verifies the branches used by its rank three witness.",
+  "source_digest": "708ebbd503508d15f131d8e31c9fcdfef13a9970c79a2529958aeb7d00e6f5e2",
+  "target_id": "proposition"
+}
