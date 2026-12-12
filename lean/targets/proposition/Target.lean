@@ -143,6 +143,14 @@ noncomputable def OkadaDiscriminantTarget.diagramCoefficient
 abbrev OkadaDiscriminantTarget.CellHalf (S : OkadaDiscriminantTarget.FibonacciSet N) :=
   { H : OkadaDiscriminantTarget.HalfDiagram N // OkadaDiscriminantTarget.propagatingLabels N H = S.val }
 
+-- Enumerate the same subtype by filtering the finite type of half diagrams.
+noncomputable local instance cellHalfFintype (S : OkadaDiscriminantTarget.FibonacciSet N) :
+    Fintype (OkadaDiscriminantTarget.CellHalf N S) :=
+  @Subtype.fintype (OkadaDiscriminantTarget.HalfDiagram N)
+    (fun H => OkadaDiscriminantTarget.propagatingLabels N H = S.val)
+    (fun H => Finset.decidableEq (OkadaDiscriminantTarget.propagatingLabels N H) S.val)
+    inferInstance
+
 /-- The cell module action given by the coefficients retaining the prescribed right half. -/
 noncomputable def OkadaDiscriminantTarget.cellAction
     (S : OkadaDiscriminantTarget.FibonacciSet N) (z : OkadaDiscriminantTarget.Presented N 𝕂 R) (v : OkadaDiscriminantTarget.CellHalf N S → 𝕂) :
