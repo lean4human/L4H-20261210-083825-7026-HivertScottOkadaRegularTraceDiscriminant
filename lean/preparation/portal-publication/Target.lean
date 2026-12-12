@@ -149,7 +149,7 @@ noncomputable local instance cellHalfFintype (S : OkadaDiscriminantTarget.Fibona
   @Subtype.fintype (OkadaDiscriminantTarget.HalfDiagram N)
     (fun H => OkadaDiscriminantTarget.propagatingLabels N H = S.val)
     (fun H => Finset.decidableEq (OkadaDiscriminantTarget.propagatingLabels N H) S.val)
-    inferInstance
+    (by classical exact inferInstance)
 
 /-- The cell module action given by the coefficients retaining the prescribed right half. -/
 noncomputable def OkadaDiscriminantTarget.cellAction
