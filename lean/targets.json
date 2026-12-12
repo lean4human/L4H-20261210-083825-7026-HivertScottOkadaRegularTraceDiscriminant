@@ -24,6 +24,30 @@
           "value": "该猜想试图利用各胞腔模双线性型的 Gram 行列式精确表示正则迹判别式，从而联系 Okada 代数的排列词基与胞腔结构。"
         }
       },
+      "review": {
+        "boundary_cases": "The rank zero source case has one empty word and one empty cell basis element. Both determinants are one. The target includes rank one and allows empty parameter families, zero parameters and arbitrary field characteristic.",
+        "correspondence": {
+          "conclusion": "The regular trace discriminant equals the product of the cell Gram determinants, each raised to twice the dimension of its cell module.",
+          "correspondence": "The paper gives the finite dimensional basis, diagram multiplication coefficients and defining scalar equation. Lean uses the corresponding quotient words, trace and cell coordinates.",
+          "definitions": "The quotient presentation defines the generators, the permutation code fixes the word basis, and equal propagating labels index the diagram cell bases.",
+          "hypotheses": "The Lean proposition ranges over positive ranks and arbitrary fields and takes every pair of parameter tuples of the sizes dictated by the presentation.",
+          "reviewer": "site-review-rm_P5aH328afemMia-8BqvNJbnMjguqLPUjnGfUgLS8",
+          "scope": "The exact equality is the conjecture of Hivert and Scott. Stanley’s question asks for the general discriminant. The rank zero instance in the paper is the unit algebra and satisfies the equality.",
+          "source_statement": "Hivert and Scott, arXiv version one, page sixty, Conjecture 7.9 and its immediately preceding definition of the regular trace Gram matrix."
+        },
+        "dependencies": "The source uses the permutation word basis theorem, the diagram monoid correspondence, cellularity and the action equation. The citation proof transports the quotient relation and applies the fixed negation.",
+        "domains": "The rank is a positive natural number, the scalars lie in an arbitrary field of the Lean universe used by the target, and the matrices are finite and indexed by the given bases.",
+        "evidence": {
+          "audit_sha256": "569b9b05e104d98099c17c85d4609af0bb2e98397f76dcfc64b54a9bb34f0ab6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "368bfe2466e53ed2172bbd698db3881627f41c8a5ff17ddcd2e809acc6a8228e"
+        },
+        "nonvacuity": "The source supplies bases without a genericity assumption. The fixed rational rank three certificate establishes the diagram basis and all cell equations used by its counterexample.",
+        "preparer": "site-publication-2d2a0d41ede346e16d0534fb363996ca85d52ccb",
+        "reviewer": "site-review-rm_P5aH328afemMia-8BqvNJbnMjguqLPUjnGfUgLS8",
+        "source_sha256": "ff7250453580e5e82e509b344a30b65058ed07670b027cf12c5828e449925f6d",
+        "target_digest": "1d11734c8618c695869558bc1b27fb58ad920e5b2ce23f7ab0f8583d7cb34515"
+      },
       "source": {
         "authors": [
           "Florent Hivert",
@@ -35,7 +59,7 @@
         "revision": "2d2a0d41ede346e16d0534fb363996ca85d52ccb",
         "sha256": "ff7250453580e5e82e509b344a30b65058ed07670b027cf12c5828e449925f6d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1d11734c8618c695869558bc1b27fb58ad920e5b2ce23f7ab0f8583d7cb34515"
     }
   }
